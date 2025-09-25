@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FlowPlan — AI Scheduling & Tasks</title>
+<style>
+  body { margin:0; font-family: -apple-system, BlinkMacSystemFont, sans-serif; background:#0f172a; color:#f0f0f0; line-height:1.5; }
+  a { color:#0ea5a7; text-decoration:none; }
+  header { padding:2rem; text-align:center; background:linear-gradient(120deg,#0f172a,#0ea5a7); }
+  header h1 { font-size:1.8rem; margin-bottom:0.5rem; }
+  header p { font-size:1rem; margin-bottom:1rem; }
+  button { background:#0ea5a7; color:#0f172a; border:none; padding:0.5rem 1rem; border-radius:6px; font-weight:bold; }
+  section { padding:2rem 1rem; max-width:600px; margin:auto; }
+  h2 { font-size:1.4rem; margin-bottom:0.5rem; color:#fff; }
+  p { margin-bottom:1rem; color:#ccc; }
+  .feature, .pricing, .faq { background:#1e293b; padding:1rem; border-radius:8px; margin-bottom:1rem; }
+  ul { padding-left:1.2rem; margin-bottom:1rem; }
+  img { max-width:100%; border-radius:8px; }
+  footer { text-align:center; font-size:0.8rem; padding:1rem; color:#888; }
+  details { background:#1e293b; padding:0.5rem 1rem; border-radius:6px; margin-bottom:0.5rem; }
+  summary { font-weight:bold; cursor:pointer; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>FlowPlan</h1>
+  <p>AI teammates for your calendar & tasks — without the agency price.</p>
+  <button onclick="alert('Sign up demo!')">Start Free</button>
+</header>
+
+<section>
+  <h2>Features</h2>
+  <div class="feature">
+    <strong>Smart scheduling</strong>
+    <p>Auto-prioritize tasks and fill your calendar with high-impact work while protecting deep focus time.</p>
+  </div>
+  <div class="feature">
+    <strong>Auto-extract tasks</strong>
+    <p>Paste meeting notes — FlowPlan extracts action items and schedules follow-ups.</p>
+  </div>
+  <div class="feature">
+    <strong>Meeting assistant</strong>
+    <p>One-click propose times, auto-confirm, and follow-up messages.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Pricing</h2>
+  <div class="pricing">
+    <strong>Free</strong>
+    <ul>
+      <li>1 user</li>
+      <li>25 AI credits / month</li>
+      <li>Basic calendar sync</li>
+    </ul>
+    <button>Get Started</button>
+  </div>
+  <div class="pricing">
+    <strong>Starter — $9/mo</strong>
+    <ul>
+      <li>500 AI credits</li>
+      <li>AI calendar & meeting assistant</li>
+    </ul>
+    <button>Start Trial</button>
+  </div>
+  <div class="pricing">
+    <strong>Pro — $19/mo</strong>
+    <ul>
+      <li>3,000 AI credits</li>
+      <li>Advanced scheduling + docs</li>
+    </ul>
+    <button>Choose Pro</button>
+  </div>
+</section>
+
+<section>
+  <h2>FAQ</h2>
+  <details>
+    <summary>How does AI credit usage work?</summary>
+    <p>Each AI action (summarize, extract tasks, auto-plan day) consumes credits depending on model & length. Free tier gets 25 credits/month.</p>
+  </details>
+  <details>
+    <summary>Can I connect Google Calendar?</summary>
+    <p>Yes — only reads events you allow and never shares data without consent.</p>
+  </details>
+</section>
+
+<footer>
+  &copy; 2025 FlowPlan — Built for busy people.
+</footer>
+
+</body>
+</html>
